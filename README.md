@@ -98,4 +98,4 @@ AI assistance (Claude) was used during development for **debugging and code revi
 ## Authors
 
 - **Sergio Marín Álvarez** (`smarin-a`) · [@sermaal11](https://github.com/sermaal11)
-- **Juan Bautista Delorme** (`jdelorme`) · [@VolmerES](https://github.com/VolmerES) · [Portfolio](https://juandelorme-portfolio.volmer.es)
+- **Juan Bautista Delorme** (`jdelorme`) · [@VolmerES](https://github.com/VolmerES) · [Portfolio](https://juandelorme-portfolio.volmer.es) · [LinkedIn](https://www.linkedin.com/in/jdelorme/)
