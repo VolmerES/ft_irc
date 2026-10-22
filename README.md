@@ -2,6 +2,8 @@ _This project has been created as part of the 42 curriculum by smarin-a, jdelorm
 
 # ft_irc
 
+**Grade: 100/100**
+
 ## Description
 
 `ft_irc` is an IRC server written in **C++98**, built as part of the 42 school curriculum. The goal is to implement a functional IRC server that complies with the IRC protocol (RFC 1459), capable of handling multiple simultaneous client connections without forking, using only non-blocking I/O and a single `poll()` call.
@@ -14,6 +16,11 @@ The server supports:
 - Channel management with operator privileges
 - Channel operator commands: KICK, INVITE, TOPIC, MODE
 - Channel modes: `+i` (invite-only), `+t` (topic restricted), `+k` (key/password), `+o` (operator), `+l` (user limit)
+
+On top of the subject, the server runs **ModBot**, an invisible moderator (`src/Bot.cpp`). It
+blocks channel messages containing insults, in Spanish and English, and warns the sender. On the
+third strike it kicks them from the channel. ModBot is not a real client: the server writes its
+messages with the `:ModBot` prefix.
 
 The reference IRC client used for testing and evaluation is **HexChat**.
 
@@ -85,3 +92,10 @@ Type commands fragment by fragment using `Ctrl+D` to flush without a newline. Th
 ### AI usage
 
 AI assistance (Claude) was used during development for **debugging and code review** tasks: identifying edge cases in the command parser, reviewing numeric reply codes against the RFC, and spotting potential issues such as use-after-free conditions after client removal. All generated suggestions were reviewed, tested and validated by the team before being incorporated into the project.
+
+---
+
+## Authors
+
+- **Sergio Marín Álvarez** (`smarin-a`) · [@sermaal11](https://github.com/sermaal11)
+- **Juan Bautista Delorme** (`jdelorme`) · [@VolmerES](https://github.com/VolmerES) · [Portfolio](https://juandelorme-portfolio.volmer.es)
